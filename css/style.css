@@ -698,3 +698,4 @@ body{padding-top:68px}
 }
 
 .proj.wide .pfigs{display:flex;flex-direction:column;gap:18px;align-self:center;min-width:0}
+@media (max-width:900px){.proj.wide>.pfig,.proj.wide>.pfigs{order:-1}}
