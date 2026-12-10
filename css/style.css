@@ -696,3 +696,5 @@ body{padding-top:68px}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+.proj.wide .pfigs{display:flex;flex-direction:column;gap:18px;align-self:center;min-width:0}
