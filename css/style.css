@@ -699,3 +699,4 @@ body{padding-top:68px}
 
 .proj.wide .pfigs{display:flex;flex-direction:column;gap:18px;align-self:center;min-width:0}
 @media (max-width:900px){.proj.wide>.pfig,.proj.wide>.pfigs{order:-1}}
+.avatar-inner .grad-text{background:linear-gradient(90deg,var(--primary),var(--secondary),var(--accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
