@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=a91f90d5">
+<link rel="stylesheet" href="css/style.css?v=35479ee4">
 
 </head>
 <body>
@@ -161,6 +161,7 @@
         <div class="pcol">
           <div class="meta"><span class="badge">New · LLM Agents</span><span class="when">2026 · Personal project</span></div>
           <h3>Contextual Recall: an AI Assistant with Long-Term Memory</h3>
+          <p class="tldr">An assistant that remembers you. It answered 20 of 20 questions about earlier chats, against 2 with memory switched off.</p>
           <p>Most chatbots forget you when a chat ends, or resend the whole history every time. I built an assistant with LangGraph that saves durable facts about you in Chroma DB, ranks them by similarity, importance and recency, brings back only the best five, and keeps the current chat short with a running summary. It can also save or forget memories on request with its own tools.</p>
           <div class="metrics"><div><b>100%</b><span>questions answered from earlier chats (vs 10% without memory)</span></div><div><b>0.94&nbsp;s</b><span>average reply, including the model call</span></div><div><b>74&nbsp;ms</b><span>median time to recall memories</span></div></div>
           <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">Chroma DB</span><span class="tag">Gemini</span><span class="tag">sentence-transformers</span><span class="tag">FastAPI</span><span class="tag">Tool calling</span></div>
@@ -173,6 +174,7 @@
         <div class="pcol">
         <div class="meta"><span class="badge">Published · Live demo</span><span class="when">ICRTC 2023 · LNNS vol. 954</span></div>
         <h3>Sensitive Data Classification Using Deep Network with Sequential Models</h3>
+          <p class="tldr">Spots photos of passports, licences and other personal documents before you share them. It got 3 of 100 held-out images wrong.</p>
         <p>My first research project, now a working tool. CNN and LSTM models separate personal documents (passports, licences, number plates, cheques) from ordinary photos, and I compared them with SVM and logistic regression. Accuracy was weak on external data, so I gathered my own dataset. The Sensitivity Checker runs the model in your browser with a Grad-CAM heatmap, text reading and pattern checks, and nothing is uploaded.</p>
         <div class="metrics"><div><b>97.5%</b><span>CNN accuracy</span></div><div><b>+13.5 pts</b><span>over SVM (84.02%)</span></div><div><b>3 / 100</b><span>errors on held-out images</span></div></div>
         <div class="tags"><span class="tag">Python</span><span class="tag">CNN</span><span class="tag">LSTM</span><span class="tag">SVM</span><span class="tag">TensorFlow.js</span><span class="tag">Grad-CAM</span><span class="tag">OCR</span></div>
@@ -192,6 +194,7 @@
         <div class="pcol">
           <div class="meta"><span class="badge">New · Data Mining</span><span class="when">2026 · WHO data</span></div>
           <h3>NutriMort: Nutritional Risk Factors in Child Mortality</h3>
+          <p class="tldr">Nutrition mostly tracked the passing years, so the data couldn't show whether it explains the stall in UK infant mortality.</p>
           <p>UK infant mortality fell for decades, then stopped falling around 2014. To ask whether nutrition explains it, I combined two World Health Organization datasets for the UK, child mortality (1949–2024) and nutrition (1980–2024), and took them through the full knowledge discovery process: cleaning and integration, exploration with PCA and MDS, an OLAP fact constellation schema, then clustering and classification.</p>
           <div class="metrics"><div><b>95.7%</b><span>k-NN test accuracy (vs 47.8% baseline)</span></div><div><b>0.637</b><span>k-means silhouette (k&nbsp;=&nbsp;2)</span></div><div><b>r&nbsp;=&nbsp;0.92</b><span>low birth weight vs neonatal mortality</span></div></div>
           <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span><span class="tag">SciPy</span><span class="tag">Seaborn</span><span class="tag">k-means</span><span class="tag">k-NN</span><span class="tag">Random forest</span><span class="tag">PCA &amp; MDS</span><span class="tag">OLAP</span></div>
@@ -205,6 +208,7 @@
         <div class="pcol">
         <div class="meta"><span class="badge">Published · IEEE · Award</span><span class="when">ICCCNT 2023 · IIT Delhi</span></div>
         <h3>Gene Expression Analysis for Leukemia</h3>
+          <p class="tldr">Can gene expression data pick out leukemia? The best model reached 94.92% balanced accuracy on data from 282 patients.</p>
         <p>An ML pipeline for early leukemia detection from gene expression data, with Rat Swarm Optimisation for feature selection. I compared Ridge, Passive Aggressive and Stochastic Gradient classifiers. The work won the conference's <b class="award-inline">“Most Unique Project” award</b> and is Scopus-indexed.</p>
         <div class="metrics"><div><b>94.92%</b><span>balanced accuracy</span></div><div><b>96.85%</b><span>precision (Ridge + RSO)</span></div><div><b>94.84%</b><span>Matthews corr. coef.</span></div></div>
         <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Metaheuristics</span><span class="tag">Bioinformatics</span></div>
@@ -260,7 +264,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span class="k">Grade</span><span class="v">In progress</span></li>
         </ul>
         <p class="note">Relevant Coursework</p>
-        <div class="tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Data Mining</span><span class="tag">Big Data Processing</span><span class="tag">Neural Networks &amp; Deep Learning</span><span class="tag">Applied Statistics</span><span class="tag">Risk &amp; Decision Making</span><span class="tag">Digital Media &amp; Social Networks</span></div>
+        <div class="tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">Neural Networks &amp; Deep Learning</span><span class="tag">Big Data Processing</span><span class="tag">Applied Statistics</span></div>
       </div>
       <div class="card glass hov reveal">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
@@ -272,7 +276,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span class="k">CGPA</span><span class="v"><b>8.82 / 10</b></span></li>
         </ul>
         <p class="note">Relevant Coursework</p>
-        <div class="tags"><span class="tag">Deep Learning</span><span class="tag">Artificial Intelligence</span><span class="tag">Data Analytics with Hadoop</span><span class="tag">Data Warehouse &amp; Knowledge Mining</span><span class="tag">Business Intelligence</span><span class="tag">Soft Computing</span><span class="tag">Data Science</span><span class="tag">Cyber Security</span><span class="tag">Design &amp; Analysis of Algorithms</span></div>
+        <div class="tags"><span class="tag">Deep Learning</span><span class="tag">Artificial Intelligence</span><span class="tag">Data Analytics with Hadoop</span><span class="tag">Data Warehouse &amp; Knowledge Mining</span><span class="tag">Design &amp; Analysis of Algorithms</span></div>
       </div>
     </div>
   </div>

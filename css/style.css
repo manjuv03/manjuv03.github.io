@@ -738,3 +738,5 @@ body{padding-top:68px}
 li.reveal p a,li.reveal span a{display:inline-block;padding:5px 6px;margin:-5px -6px}
 @media (min-width:981px){.skills{grid-template-columns:repeat(6,minmax(0,1fr))}.skills>.card{grid-column:span 2}.skills>.card:nth-child(n+4){grid-column:span 3}}
 @media (min-width:621px) and (max-width:980px){.skills>.card:last-child{grid-column:1/-1}}
+.proj p.tldr{color:var(--fg);font-weight:600;font-size:16.5px;line-height:1.5;text-wrap:pretty}
+.edu .tags{align-content:flex-start;align-items:flex-start}
