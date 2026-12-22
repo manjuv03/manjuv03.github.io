@@ -736,3 +736,5 @@ body{padding-top:68px}
 }
 @media (max-width:860px){body:has(.links.open) #chat-fab{display:none}}
 li.reveal p a,li.reveal span a{display:inline-block;padding:5px 6px;margin:-5px -6px}
+@media (min-width:981px){.skills{grid-template-columns:repeat(6,minmax(0,1fr))}.skills>.card{grid-column:span 2}.skills>.card:nth-child(n+4){grid-column:span 3}}
+@media (min-width:621px) and (max-width:980px){.skills>.card:last-child{grid-column:1/-1}}
