@@ -92,6 +92,26 @@
       ri=(ri+1)%rs.length;var nx=rs[ri];nx.classList.remove('out');void nx.offsetWidth;nx.classList.add('on');
       setTimeout(function(){cur.classList.remove('out')},600)},2600);}
 
+  // project images: tap to enlarge
+  var zoom=document.getElementById('zoom'),zin=document.getElementById('zoom-in'),zcap=document.getElementById('zoom-cap');
+  if(zoom&&zoom.showModal){
+    document.querySelectorAll('.pfig').forEach(function(f){
+      var m=f.querySelector('img,svg.chart'),cap=f.querySelector('figcaption');if(!m)return;
+      var b=document.createElement('div');b.className='zoomable';b.tabIndex=0;b.setAttribute('role','button');
+      b.setAttribute('aria-label','Enlarge: '+(m.getAttribute('alt')||m.getAttribute('aria-label')||''));
+      m.parentNode.insertBefore(b,m);b.appendChild(m);
+      b.insertAdjacentHTML('beforeend','<span class="zi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>');
+      function open(){var c=m.cloneNode(true);c.removeAttribute('id');c.removeAttribute('loading');if(c.tagName==='IMG'){c.removeAttribute('width');c.removeAttribute('height');if(m.dataset.full)c.src=m.dataset.full}
+        zin.innerHTML='';zin.appendChild(c);zcap.textContent=cap?cap.textContent:'';zoom.showModal();document.documentElement.style.overflow='hidden';zin.scrollTop=0;zin.scrollLeft=0;
+        var hint=function(){if(zoom.open&&zin.scrollWidth>zin.clientWidth+20&&zcap.textContent.indexOf('Swipe')!==0)zcap.textContent='Swipe sideways to see the rest. '+zcap.textContent};if(c.tagName==='IMG'&&!c.complete)c.addEventListener('load',hint);hint()}
+      b.addEventListener('click',open);
+      b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+    });
+    zoom.addEventListener('close',function(){document.documentElement.style.overflow='';zin.innerHTML=''});
+    zoom.addEventListener('click',function(e){if(e.target===zin||e.target===zoom)zoom.close()});
+    document.getElementById('zoom-x').addEventListener('click',function(){zoom.close()});
+  }
+
   // spotlight on cards
   document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.hov');if(!c)return;
     var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
